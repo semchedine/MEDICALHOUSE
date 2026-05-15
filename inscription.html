@@ -1,0 +1,147 @@
+<!DOCTYPEHTML>
+
+<html>
+
+<head>
+     <title>inscription</title>
+	 <link rel="stylesheet" href="CSSSS.css">
+	 <script src="JAVA.JS">
+		
+	 </script>
+
+
+</head>
+
+<body id="body_ins">
+<h1 id="hh">Create an Account</h1>
+<form onsubmit="return Validation_infos()">
+<table border="0"  id="table_3">
+
+<tr>
+	<td class="TD">First name:</td>
+	<td><input type="text" name="nom" id="fname" class="INPUT" ></td>
+</tr>
+<tr>
+	<td class="TD">Last name:</td>
+	<td><input type="text" name="prenom" id="lname" class="INPUT"> </td>
+</tr>
+<tr>
+	<td class="TD">  Age: </td>
+	<td>  <input type="number" name="age" id="age" class="INPUT"> </td>
+</tr>
+<tr>
+	<td class="TD"> Wilaya:</td>
+	<td>  	                       <select name="wilaya" id="wilaya" class="INPUT">
+	<option value="" disabled selected>-- Select Wilaya --</option>
+    <option value="1">01 - Adrar</option>
+    <option value="2">02 - Chlef</option>
+    <option value="3">03 - Laghouat</option>
+    <option value="4">04 - Oum El Bouaghi</option>
+    <option value="5">05 - Batna</option>
+    <option value="6">06 - Béjaïa</option>
+    <option value="7">07 - Biskra</option>
+    <option value="8">08 - Béchar</option>
+    <option value="9">09 - Blida</option>
+    <option value="10">10 - Bouira</option>
+    <option value="11">11 - Tamanrasset</option>
+    <option value="12">12 - Tébessa</option>
+    <option value="13">13 - Tlemcen</option>
+    <option value="14">14 - Tiaret</option>
+    <option value="15">15 - Tizi Ouzou</option>
+    <option value="16">16 - Alger</option>
+    <option value="17">17 - Djelfa</option>
+    <option value="18">18 - Jijel</option>
+    <option value="19">19 - Sétif</option>
+    <option value="20">20 - Saïda</option>
+    <option value="21">21 - Skikda</option>
+    <option value="22">22 - Sidi Bel Abbès</option>
+    <option value="23">23 - Annaba</option>
+    <option value="24">24 - Guelma</option>
+    <option value="25">25 - Constantine</option>
+    <option value="26">26 - Médéa</option>
+    <option value="27">27 - Mostaganem</option>
+    <option value="28">28 - M'Sila</option>
+    <option value="29">29 - Mascara</option>
+    <option value="30">30 - Ouargla</option>
+    <option value="31">31 - Oran</option>
+    <option value="32">32 - El Bayadh</option>
+    <option value="33">33 - Illizi</option>
+    <option value="34">34 - Bordj Bou Arréridj</option>
+    <option value="35">35 - Boumerdès</option>
+    <option value="36">36 - El Tarf</option>
+    <option value="37">37 - Tindouf</option>
+    <option value="38">38 - Tissemsilt</option>
+    <option value="39">39 - El Oued</option>
+    <option value="40">40 - Khenchela</option>
+    <option value="41">41 - Souk Ahras</option>
+    <option value="42">42 - Tipaza</option>
+    <option value="43">43 - Mila</option>
+    <option value="44">44 - Aïn Defla</option>
+    <option value="45">45 - Naâma</option>
+    <option value="46">46 - Aïn Témouchent</option>
+    <option value="47">47 - Ghardaïa</option>
+    <option value="48">48 - Relizane</option>
+    <option value="49">49 - El M'Ghair</option>
+    <option value="50">50 - El Meniaa</option>
+    <option value="51">51 - Ouled Djellal</option>
+    <option value="52">52 - Bordj Badji Mokhtar</option>
+    <option value="53">53 - Béni Abbès</option>
+    <option value="54">54 - Timimoun</option>
+    <option value="55">55 - Touggourt</option>
+    <option value="56">56 - Djanet</option>
+    <option value="57">57 - In Salah</option>
+    <option value="58">58 - In Guezzam</option>
+    <option value="59">59 - Bou Saâda</option>
+    <option value="60">60 - Messad</option>
+    <option value="61">61 - Aflou</option>
+    <option value="62">62 - Barika</option>
+    <option value="63">63 - Ksar El Boukhari</option>
+    <option value="64">64 - Ain Oussera</option>
+    <option value="65">65 - Labiodh Sidi Cheikh</option>
+    <option value="66">66 - Delaa</option>
+    <option value="67">67 - Ferryville</option>
+    <option value="68">68 - Chelghoum Laid</option>
+    <option value="69">69 - Ain Sefra</option>
+	                                    
+	
+	                               </select>
+ </td>
+</tr>
+<tr>
+	<td class="TD"> Phone number: </td>
+	<td ><input type="text" name="telephone" id="phone" class="INPUT"> </td>
+</tr>
+<tr>
+	<td class="TD"> E_mail: </td>
+	<td> <input type="email" name="email" id="email" class="INPUT">  </td>
+</tr>
+<tr>
+	<td class="TD"> Adresse:</td>
+	<td> <textarea  name=" addresse" id="address" class="INPUT"></textarea> </td>
+	
+</tr>
+
+<tr>
+	<td class="TD"> Password:  </td>
+	<td> <input type="password" name="motdepasse" id="password" class="INPUT"> </td>
+</tr>
+<tr>
+	<td class="TD"> Confirme the password:   </td>
+	<td> <input type="password" name="motdepasse" id="confirm" class="INPUT"> </td>
+</tr>
+<tr>
+	<td class="TD"> sexe: </td>
+	<td class="INPUT"> <input type="radio" name="sexe" value="hh" >homme
+		 <input type="radio" name="sexe" value="ff" >femme </td>
+</tr>
+<tr>
+	<td>   </td>
+	<td colspan="2"> <input type="submit" value="Envoyer" class="SUB">
+		<input type="reset" value="effacer" class="DEL"></td>	
+	
+</tr>
+
+</table>
+</form>
+</body>
+</html>

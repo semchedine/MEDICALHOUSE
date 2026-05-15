@@ -1,0 +1,214 @@
+/*index CSS BEGIN*/
+#titre_L1,#titre_L2 
+{
+    background-color: #e6ffff; 
+}   
+
+#titre_L11
+{
+    color: #0b577d; 
+    font-family: Arial, sans-serif; 
+    font-style: italic; 
+    font-weight:bold;
+    font-size: 40px;
+    text-align: center;
+    
+    
+} 
+
+#login
+{
+    background-color: #0b577d;
+    color: white;
+    border-radius: 20px;
+    text-align: center;
+}  
+
+.categories
+{
+   background-color: #f0f0f0; 
+    font-size: 1.2em; 
+    font-weight: bold;
+    text-align: center;
+    border-radius: 5px;
+}
+
+#tabl
+{
+    margin-left: auto; 
+    margin-right: auto;
+    background-color: #ADD8E6; 
+    border-collapse: collapse;
+    
+}
+
+.IMG
+{
+    width: 150px;
+    height: 150px; 
+    border-radius: 5px;
+}
+
+td{
+    text-align: center;
+    vertical-align: middle;
+}
+
+.PR
+{
+    background-color: #e6fdff; 
+    font-size: 14px; 
+    text-align: center;
+    padding: 8px 0;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.PR:active
+{
+    font-size: 18px; 
+    color: #27ae60;
+}
+
+.IMG:hover
+{
+    transform:scale(1.2) ;
+    z-index: 10;
+}
+/*INDEX CSS END*/
+/*----------------------------------------------------------------------------------------------*/
+#bodyy /*BODY LOGIN*/
+{
+   background-image:url(images/bai.jpg);
+   background-position: center;
+   height: 210px;
+}
+
+#PHOTO /* image*/
+{
+    width:  90px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+#H1 /*title WELCOME;*/
+{
+    color: #2c5282;
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+#Tablle1 /*TABLE1 LOGIN*/
+{
+   margin: auto;
+}
+
+#Tablle2 /*table2 LOGIN;*/
+{
+    
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    width: 550px;
+    margin: auto;
+    
+
+}
+.TD
+{
+    font-weight: bold;
+    color: #333;
+    width: 30%;
+    font-size: 20px;
+    text-align: left;
+}
+
+.INPUT
+{
+    border-radius: 10px;
+    font-size: x-large;
+    
+}
+.SUB
+{
+    background: #2b6cb0;
+    color: white;
+    font-size:x-large;
+    border-radius: 20px;
+    border: 0;
+}
+.SUB:hover
+{
+    transform:scale(1.1) ;
+    z-index: 10;
+}
+.DEL
+{
+    background: #edf2f7;
+    color: #4a5568;
+    font-size: x-large;
+    border-radius: 20px;
+    border: 0;
+}
+.DEL:hover
+{
+    transform:scale(1.1) ;
+    z-index: 10;
+}
+#SIGN /* SIGNUP*/
+{
+    background: white;
+    color: #2d3748;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    
+}
+#SIBANNER
+{
+    margin-top: 40px;
+    background: linear-gradient(90deg, #2c7a7b, #4fd1c5);
+    padding: 10px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+#SIGN:hover
+{
+    transform:scale(1.2) ;
+    z-index: 10;
+}
+/*login css end*/
+/*----------------------------------------------------------------------------------------------*/
+#body_ins
+{
+    background-image: url(images/un.JPG);
+    background-position: center;
+    background-size: 1300px;
+    height: auto;
+    
+}
+#hh
+{
+    color: #2c5282;
+    text-align: center;
+    font-size: 3rem;
+    margin:auto;
+    
+}
+#table_3
+{
+    background: rgb(158, 212, 252);
+    border-radius: 20px;
+    height: 500px;
+    width: auto;
+    margin: auto;
+}
+
